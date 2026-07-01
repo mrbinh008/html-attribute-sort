@@ -1,0 +1,33 @@
+{
+	"name": "html-attribute-sorter",
+	"version": "1.0.0",
+	"description": "A production-ready formatter that only reorders HTML tag attributes while preserving everything else exactly as-is.",
+	"main": "src/cli.js",
+	"bin": {
+		"html-attr-sort": "./src/cli.js"
+	},
+	"engines": {
+		"node": ">=20.0.0"
+	},
+	"scripts": {
+		"test": "node --test test/**/*.test.js",
+		"lint": "eslint .",
+		"format": "prettier --write ."
+	},
+	"keywords": [
+		"html",
+		"formatter",
+		"attributes",
+		"sorter",
+		"php",
+		"blade",
+		"twig",
+		"vue"
+	],
+	"author": "Google DeepMind pair programmer",
+	"license": "MIT",
+	"devDependencies": {
+		"eslint": "^9.0.0",
+		"prettier": "^3.0.0"
+	}
+}
